@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:8000/api",
+  baseURL: "https://patient-admission-app-kuji.onrender.com/api",
 });
 
 export const getOptions = () => API.get("/options");
